@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Source media files (copies already in public/)
+/*.mp4
+/*.png
+/*.jpg
+/*.PNG
+/.claude/
