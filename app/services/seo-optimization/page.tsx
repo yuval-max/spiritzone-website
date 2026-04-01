@@ -144,10 +144,10 @@ export default function SEOOptimization() {
       <section className="mx-auto max-w-6xl px-6 py-16 text-center">
         <ScrollReveal>
           <h2 className="text-2xl font-bold md:text-3xl">Ready to Rank Higher?</h2>
-          <p className="mt-3 text-muted">Get a free SEO audit and discover your growth opportunities.</p>
+          <p className="mt-3 text-muted">Let&apos;s discuss your SEO goals and build a strategy that delivers results.</p>
           <div className="mt-6 flex flex-wrap justify-center gap-4">
             <Link href="/contact" className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-blue-500 to-cyan-400 px-6 py-3 font-semibold text-white transition-all hover:scale-105">
-              Get Your Free SEO Audit <ArrowRight className="h-4 w-4" />
+              Get Started <ArrowRight className="h-4 w-4" />
             </Link>
             <Link href="/portfolio" className="rounded-xl border border-card-border px-6 py-3 font-semibold text-foreground transition-colors hover:border-accent hover:text-accent">
               See SEO Case Studies

@@ -66,8 +66,20 @@ export default function RealEstate() {
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-b from-emerald-500/5 via-transparent to-transparent" />
+      <section className="relative overflow-hidden min-h-[70vh] flex items-center">
+        {/* Video Background */}
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          className="absolute inset-0 h-full w-full object-cover"
+        >
+          <source src="/videos/luxury-villa.mp4" type="video/mp4" />
+        </video>
+        {/* Dark overlay for readability */}
+        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/40" />
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/50" />
         <div className="relative mx-auto max-w-6xl px-6 py-20 md:py-28">
           <ScrollReveal>
             <p className="text-sm font-medium uppercase tracking-widest text-emerald-400">

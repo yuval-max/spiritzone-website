@@ -104,8 +104,8 @@ export default async function BlogArticle({ params }: PageProps) {
       <div className="mt-12 rounded-xl border border-card-border bg-card-bg p-8 text-center">
         <h3 className="text-xl font-bold">Need Help With Your Strategy?</h3>
         <p className="mt-2 text-sm text-muted">
-          Our team can implement these strategies for your business. Book a free
-          consultation today.
+          Our team can implement these strategies for your business. Get in
+          touch to discuss your project.
         </p>
         <Link
           href="/contact"

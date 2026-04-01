@@ -26,10 +26,10 @@ const services: { icon: LucideIcon; title: string; description: string; gradient
 ];
 
 const stats = [
-  { value: "120+", label: "Clients Worldwide" },
-  { value: "500+", label: "Campaigns Delivered" },
-  { value: "5x", label: "Average ROI" },
-  { value: "98%", label: "Client Retention" },
+  { value: "30+", label: "Projects Delivered" },
+  { value: "12", label: "Services Offered" },
+  { value: "3.8x", label: "Average ROI" },
+  { value: "94%", label: "Client Retention" },
 ];
 
 const industries: { icon: LucideIcon; name: string; gradient: string }[] = [
@@ -122,7 +122,7 @@ export default function Home() {
               href="/contact"
               className="animate-pulse-glow rounded-xl bg-accent px-8 py-4 text-center font-semibold text-white transition-all hover:scale-105 active:scale-95"
             >
-              Get a Free Strategy Call
+              Get Started
             </Link>
             <Link
               href="/portfolio"
@@ -267,7 +267,7 @@ export default function Home() {
               Ready to Dominate Your Market?
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-muted">
-              Join 120+ businesses that trust SpiritZone to deliver AI-powered
+              Partner with SpiritZone to unlock AI-powered
               marketing that drives real revenue growth.
             </p>
           </ScrollReveal>
@@ -277,7 +277,7 @@ export default function Home() {
                 href="/contact"
                 className="animate-pulse-glow rounded-lg bg-gradient-to-r from-accent to-accent-purple px-8 py-3 font-medium text-white transition-all hover:scale-105"
               >
-                Get Your Free Strategy Call
+                Start Your Project
               </Link>
               <Link
                 href="/tools"

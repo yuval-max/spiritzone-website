@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     siteName: "SpiritZone Ltd",
     title: "SpiritZone Ltd | AI-Powered Digital Marketing Agency",
     description:
-      "Milano-based digital marketing agency specializing in AI-powered SEO, PPC, social media, and web development. 120+ clients. 5x average ROI.",
+      "Digital marketing agency specializing in AI-powered SEO, PPC, social media, and web development. 5x average ROI.",
   },
   twitter: {
     card: "summary_large_image",

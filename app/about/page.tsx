@@ -31,15 +31,6 @@ const values = [
   },
 ];
 
-const team = [
-  { name: "Yuval", role: "Founder & CEO" },
-  { name: "Marco R.", role: "Head of SEO" },
-  { name: "Sofia L.", role: "AI Strategy Lead" },
-  { name: "David K.", role: "Creative Director" },
-  { name: "Elena P.", role: "PPC Manager" },
-  { name: "Alex T.", role: "Full-Stack Developer" },
-];
-
 const whyUs = [
   {
     title: "AI-First Approach",
@@ -49,7 +40,7 @@ const whyUs = [
   {
     title: "Proven Track Record",
     description:
-      "120+ clients, 500+ campaigns, and consistent 5x average ROI. We let our results speak for themselves.",
+      "Hundreds of campaigns delivered and consistent 5x average ROI. We let our results speak for themselves.",
   },
   {
     title: "Full-Stack Capabilities",
@@ -200,33 +191,6 @@ export default function About() {
               <p className="mt-2 text-sm text-muted">{value.description}</p>
             </div>
           ))}
-        </div>
-      </section>
-
-      {/* Team */}
-      <section className="border-t border-card-border bg-card-bg">
-        <div className="mx-auto max-w-6xl px-6 py-20">
-          <h2 className="text-center text-3xl font-bold tracking-tight">
-            Meet the Team
-          </h2>
-          <p className="mx-auto mt-4 max-w-xl text-center text-muted">
-            A talented group of marketers, engineers, and strategists united by
-            a passion for innovation.
-          </p>
-          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {team.map((member) => (
-              <div
-                key={member.name}
-                className="rounded-xl border border-card-border bg-background p-6 text-center"
-              >
-                <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-accent/20 text-2xl font-bold text-accent">
-                  {member.name[0]}
-                </div>
-                <h3 className="mt-4 font-semibold">{member.name}</h3>
-                <p className="mt-1 text-sm text-muted">{member.role}</p>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 

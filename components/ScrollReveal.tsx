@@ -30,7 +30,7 @@ export default function ScrollReveal({
       className={className}
       initial={{ opacity: 0, ...offset }}
       whileInView={{ opacity: 1, y: 0, x: 0 }}
-      viewport={{ once: true, margin: "-50px" }}
+      viewport={{ once: true, margin: "200px" }}
       transition={{
         duration: 0.6,
         delay,
